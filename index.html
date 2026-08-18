@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Nabeeha 🎀</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Georgia", serif;
+    overflow: hidden;
+    background: linear-gradient(135deg, #ffd6e7, #fff1f7, #ffe0ec);
+    color: #6b3048;
+}
+
+.page {
+    position: fixed;
+    inset: 0;
+    display: none;
+    min-height: 100vh;
+    padding: 35px 22px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow-y: auto;
+}
+
+.page.active {
+    display: flex;
+    animation: fadeIn 0.8s ease;
+}
+
+.content {
+    width: 100%;
+    max-width: 430px;
+    position: relative;
+    z-index: 2;
+}
+
+h1 {
+    font-size: 42px;
+    margin-bottom: 18px;
+}
+
+h2 {
+    font-size: 30px;
+    margin-bottom: 18px;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.subtitle {
+    font-size: 19px;
+    margin-bottom: 30px;
+}
+
+button {
+    border: none;
+    padding: 15px 27px;
+    border-radius: 40px;
+    background: #e96b9b;
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+    box-shadow: 0 8px 25px rgba(150,60,100,.2);
+}
+
+button:active {
+    transform: scale(.95);
+}
+
+.card {
+    background: rgba(255,255,255,.72);
+    padding: 28px 22px;
+    border-radius: 28px;
+    box-shadow: 0 15px 40px rgba(120,50,80,.12);
+    backdrop-filter: blur(8px);
+}
+
+.reason {
+    background: rgba(255,255,255,.7);
+    margin: 10px 0;
+    padding: 14px;
+    border-radius: 18px;
+    font-size: 17px;
+}
+
+.big-heart {
+    font-size: 75px;
+    animation: heartbeat 1.5s infinite;
+    margin-bottom: 10px;
+}
+
+.final {
+    font-size: 20px;
+    line-height: 1.9;
+}
+
+.signature {
+    margin-top: 25px;
+    font-size: 18px;
+    font-style: italic;
+}
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    font-size: 22px;
+    animation: floatUp 6s linear forwards;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.sparkle {
+    position: fixed;
+    font-size: 18px;
+    animation: sparkle 2s infinite;
+    pointer-events: none;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes heartbeat {
+    0%,100% { transform: scale(1); }
+    50% { transform: scale(1.15); }
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes sparkle {
+    0%,100% { opacity: .3; transform: scale(.8); }
+    50% { opacity: 1; transform: scale(1.3); }
+}
+</style>
+</head>
+
+<body>
+
+<!-- MUSIC -->
+<audio id="music" loop>
+    <source src="apna-bana-le.mp3" type="audio/mpeg">
+</audio>
+
+
+<!-- PAGE 1 -->
+<section class="page active" id="page1">
+    <div class="content">
+
+        <div class="big-heart">🎀</div>
+
+        <h1>Hey Nabeeha... 💗</h1>
+
+        <p class="subtitle">
+            I made a little something<br>
+            just for you. ✨
+        </p>
+
+        <button onclick="startSurprise()">
+            Tap to Open 💌
+        </button>
+
+    </div>
+</section>
+
+
+<!-- PAGE 2 -->
+<section class="page" id="page2">
+    <div class="content">
+
+        <div class="big-heart">🎂</div>
+
+        <h1>Happy Birthday</h1>
+
+        <h2>Nabeeha! ❤️</h2>
+
+        <p>
+            Today is your special day, so I wanted to make
+            something a little different just to put a smile
+            on your face. 🌸
+        </p>
+
+        <br>
+
+        <button onclick="nextPage(3)">
+            There's More 🎀
+        </button>
+
+    </div>
+</section>
+
+
+<!-- PAGE 3 -->
+<section class="page" id="page3">
+    <div class="content">
+
+        <div class="card">
+
+            <h2>A Little Message For You 💌</h2>
+
+            <p>
+                Happy Birthday, Nabeeha. ❤️
+                I hope your day is filled with the kind of
+                happiness that makes you smile without even
+                realizing it. I'm really glad that I got to
+                know you, and even in this short time,
+                you've become someone who makes my ordinary
+                conversations feel a little more special.
+                🌷
+                <br><br>
+                I hope this new year of your life brings you
+                beautiful moments, lots of laughter, peace,
+                success and countless reasons to smile.
+                You deserve to feel special today, because
+                today is all about celebrating you. 🎀
+                <br><br>
+                So here's a little birthday surprise from me,
+                made with a lot of thought and a little bit
+                of craziness. 😄❤️
+            </p>
+
+        </div>
+
+        <br>
+
+        <button onclick="nextPage(4)">
+            Next 🌷
+        </button>
+
+    </div>
+</section>
+
+
+<!-- PAGE 4 -->
+<section class="page" id="page4">
+    <div class="content">
+
+        <h2>Why You're Special 🌸</h2>
+
+        <div class="reason">😊 Your smile has its own charm.</div>
+
+        <div class="reason">💗 Your personality makes you memorable.</div>
+
+        <div class="reason">✨ You make conversations more fun.</div>
+
+        <div class="reason">🥹 Even your little things are cute.</div>
+
+        <div class="reason">🌷 And honestly... you're simply you.</div>
+
+        <br>
+
+        <button onclick="nextPage(5)">
+            One Last Thing 🎁
+        </button>
+
+    </div>
+</section>
+
+
+<!-- PAGE 5 -->
+<section class="page" id="page5">
+    <div class="content">
+
+        <div class="big-heart">💗</div>
+
+        <h2>One Last Thing...</h2>
+
+        <div class="card">
+
+            <p class="final">
+                Nabeeha, I hope this little surprise
+                made your birthday a tiny bit more special. 🎀
+                <br><br>
+                Keep smiling, keep being yourself,
+                and never forget how wonderful you are.
+                <br><br>
+                Once again...
+                <br>
+                <strong>Happy Birthday, Nabeeha! 🎂❤️</strong>
+            </p>
+
+            <p class="signature">
+                — Shafain 💌
+            </p>
+
+        </div>
+
+        <br>
+
+        <button onclick="celebrate()">
+            🎉 One More Surprise
+        </button>
+
+    </div>
+</section>
+
+
+<script>
+
+let currentPage = 1;
+
+function startSurprise() {
+
+    const music = document.getElementById("music");
+
+    music.play().catch(() => {
+        console.log("Music could not autoplay.");
+    });
+
+    nextPage(2);
+    createHearts();
+
+}
+
+function nextPage(number) {
+
+    document.querySelectorAll(".page").forEach(page => {
+        page.classList.remove("active");
+    });
+
+    document.getElementById("page" + number).classList.add("active");
+
+    currentPage = number;
+
+    createHearts();
+
+}
+
+function createHearts() {
+
+    for(let i = 0; i < 8; i++) {
+
+        const heart = document.createElement("div");
+
+        heart.className = "heart";
+
+        const symbols = ["❤️","💗","💕","🎀","✨","🌸"];
+
+        heart.innerHTML =
+            symbols[Math.floor(Math.random() * symbols.length)];
+
+        heart.style.left =
+            Math.random() * 100 + "vw";
+
+        heart.style.animationDuration =
+            (4 + Math.random() * 4) + "s";
+
+        document.body.appendChild(heart);
+
+        setTimeout(() => {
+            heart.remove();
+        }, 8000);
+    }
+}
+
+function celebrate() {
+
+    for(let i = 0; i < 35; i++) {
+
+        const heart = document.createElement("div");
+
+        heart.className = "heart";
+
+        heart.innerHTML = "💗";
+
+        heart.style.left =
+            Math.random() * 100 + "vw";
+
+        heart.style.animationDuration =
+            (2 + Math.random() * 3) + "s";
+
+        document.body.appendChild(heart);
+
+        setTimeout(() => {
+            heart.remove();
+        }, 6000);
+    }
+
+}
+
+</script>
+
+</body>
+  </html>
